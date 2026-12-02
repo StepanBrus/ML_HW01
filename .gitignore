@@ -1,0 +1,38 @@
+data/
+eda_results/
+.ipynb_checkpoints/
+__pycache__/
+*_run.ipynb
+*_test.ipynb
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Секреты и переменные окружения
+.env
+.env.*
+!.env.example
+
+# Логи и временные файлы
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# ОС
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE и редакторы
+.idea/
+.vscode/
+*.sublime-workspace
+
+# Сборка и дистрибутивы
+dist/
+build/
+out/
